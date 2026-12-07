@@ -2,6 +2,15 @@
 
 What changed in each release, and why. Newest first.
 
+## 0.1.1 (unreleased): works with vsl-core 0.5
+
+**Before:** vsl-agt required vsl-core `>=0.4,<0.5`, so it could not be installed next to
+vsl-core 0.5.0.
+
+**After:** it requires `>=0.4,<0.6`. vsl-core 0.5.0 adds governance specs (`vsl_core.spec`) and
+changes nothing this package uses; the test suite passes against both 0.4 and 0.5. No code
+changes.
+
 ## 0.1.0 (2026-11-27, tag `v0.1.0`): first version, published on PyPI
 
 **Before:** VSL gates could run in Microsoft's Agent Governance Toolkit only by hand, outside its
