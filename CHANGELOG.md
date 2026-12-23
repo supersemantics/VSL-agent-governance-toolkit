@@ -2,6 +2,14 @@
 
 What changed in each release, and why. Newest first.
 
+## 0.1.2 (2026-12-23, tag `v0.1.2`): Apache License 2.0
+
+**Before:** the MIT License.
+
+**After:** the Apache License 2.0, which also gives users a licence to any patents contributors hold on their work. Nothing else changes: the code behaves as in 0.1.1.
+
+Versions up to 0.1.1 stay under the MIT License.
+
 ## 0.1.1 (2026-12-13, tag `v0.1.1`): works with vsl-core 0.5
 
 **Before:** vsl-agt required vsl-core `>=0.4,<0.5`, so it could not be installed next to

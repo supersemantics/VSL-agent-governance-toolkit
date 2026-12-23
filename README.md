@@ -245,4 +245,4 @@ unmediated; Agent Hooks is a 0.1 beta and AGT is in preview, so both APIs may ch
 
 ## License
 
-MIT. Copyright Super Semantics.
+Apache License 2.0. See [LICENSE](https://github.com/supersemantics/VSL-agent-governance-toolkit/blob/HEAD/LICENSE). Copyright Super Semantics.
