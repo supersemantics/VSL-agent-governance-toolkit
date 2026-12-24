@@ -41,6 +41,7 @@ from collections.abc import Callable, Mapping, Sequence
 from typing import Any
 
 from agent_hooks import AgentContext, Decision, Evidence, InterceptionPoint, Verdict, context_identity
+from vsl_core import require_bool
 from vsl_core.constructs import Invariant, PreNode, TerminalState
 from vsl_core.governance import GovernanceAuthority, HumanAuthorisedTransition
 from vsl_core.identity import Evidence as TransitionEvidence
@@ -85,10 +86,7 @@ async def evaluate(gate: Gate, candidate: Any) -> tuple[bool, GammaEstimate | No
         if not math.isfinite(estimate.gamma_hat):
             return False, estimate
         return bool(estimate.sufficient(gate.gamma_threshold)), estimate
-    holds = await gate.rule(candidate)
-    if not isinstance(holds, bool):
-        raise TypeError(f"Invariant '{gate.name}' rule returned {type(holds).__name__}, not a bool")
-    return holds, None
+    return require_bool(await gate.rule(candidate), f"Invariant {gate.name!r} rule"), None
 
 
 def hook_link(ctx: AgentContext) -> dict[str, Any]:

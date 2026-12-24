@@ -21,7 +21,7 @@ from .interceptor import (
     hook_link,
 )
 
-__version__ = "0.1.2"
+__version__ = "0.2.0"
 
 # write_action / enforcement arrived in vsl-core 0.4.0.
 _MIN_VSL_CORE = (0, 4, 0)

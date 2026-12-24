@@ -2,6 +2,12 @@
 
 What changed in each release, and why. Newest first.
 
+## 0.2.0 (not yet released): works with vsl-core 0.6
+
+**Before:** vsl-agt had its own check that an Invariant rule returns a boolean. It refused NumPy's `True` and `False`, and required vsl-core `>=0.4,<0.6`.
+
+**After:** it uses vsl-core's `require_bool`, so all adapters agree, and NumPy's booleans count. It requires vsl-core `>=0.6,<0.7`, where a Gamma threshold must be greater than 1.
+
 ## 0.1.2 (2026-12-23, tag `v0.1.2`): Apache License 2.0
 
 **Before:** the MIT License.

@@ -78,7 +78,7 @@ vsl-agt runs on Python 3.10 or later. AGT core 5.0, and so `VSLToolCallIntercept
 later.
 
 `agent-hooks-sdk` is a beta (0.1.0b3) and is pinned exactly. vsl-core comes from PyPI as
-`super-semantics-vsl` (0.4 or 0.5).
+`super-semantics-vsl` (0.6).
 
 ## Agent Hooks: `VSLInterceptor`
 
