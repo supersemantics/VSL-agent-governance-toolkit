@@ -2,7 +2,7 @@
 
 What changed in each release, and why. Newest first.
 
-## 0.2.0 (not yet released): works with vsl-core 0.6
+## 0.2.0 (2026-12-24, tag `v0.2.0`): works with vsl-core 0.6
 
 **Before:** vsl-agt had its own check that an Invariant rule returns a boolean. It refused NumPy's `True` and `False`, and required vsl-core `>=0.4,<0.6`.
 
